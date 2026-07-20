@@ -1,0 +1,3 @@
+Generative AI is transforming industries by enabling machines to create new content.
+LangChain provides modular components to connect language models with external data sources.
+Document loaders and text splitters form the bedrock of data ingestion pipelines in RAG systems.
